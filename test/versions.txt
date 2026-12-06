@@ -1,7 +1,7 @@
 # OpenVPN Server Version Report
-# Generated: 2026-11-29T09:58:24+00:00
+# Generated: 2026-12-06T10:00:44+00:00
 
-Alpine:    3.24.4
-OpenVPN:    2.7.9
+Alpine:    3.25.0
+OpenVPN:    2.7.10
 Easy-RSA:   3.2.5
-OpenSSL:    3.5.9
+OpenSSL:    3.5.10
